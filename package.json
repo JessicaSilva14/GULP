@@ -1,0 +1,20 @@
+{
+  "name": "projeto-automacao-gulp",
+  "version": "1.0.0",
+  "description": "Projeto com automação de SASS, JS e Imagens",
+  "main": "gulpfile.js",
+  "scripts": {
+    "start": "gulp",
+    "build": "gulp sass && gulp js && gulp images",
+    "watch": "gulp watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.0",
+    "gulp": "^5.0.0",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.71.1"
+  }
+}

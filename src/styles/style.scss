@@ -1,0 +1,11 @@
+// Estilos principais
+$primary-color: #333;
+
+body {
+    color: $primary-color;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darken($primary-color, 10%);
+}

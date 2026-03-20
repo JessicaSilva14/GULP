@@ -1,0 +1,18 @@
+# Dependências do Node
+node_modules/
+npm-debug.log*
+
+# Pasta de saída do Gulp (opcional, dependendo da sua estratégia de deploy)
+# Se você quer que o servidor de hospedagem compile o código, ignore a dist.
+# Se você quer apenas subir o código pronto, remova a linha abaixo.
+dist/
+
+# Sistema e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs e arquivos temporários
+*.log
+.eslintcache
