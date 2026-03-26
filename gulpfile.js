@@ -14,7 +14,7 @@ const paths = {
 
 // 1. Compilação do SASS
 function compilaSass() {
-    return gulp.src(paths.styles.src)
+    return gulp.src('./src/styles/style.scss')
         .pipe(sass({ outputStyle: 'compressed' }).on('error', sass.logError))
         .pipe(gulp.dest(paths.styles.dest))
         .pipe(browserSync.stream()); // Injeta o CSS sem recarregar a página toda
@@ -61,3 +61,13 @@ exports.default = gulp.series(
     gulp.parallel(compilaSass, comprimeJs, otimizaImagens),
     watchFiles
 );
+
+const ghPages = require('gulp-gh-pages');
+
+// Tarefa de Deploy
+function deploy() {
+    return gulp.src('./dist/**/*') // Envia tudo o que está na pasta dist
+        .pipe(ghPages());
+}
+
+exports.deploy = deploy;

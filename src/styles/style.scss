@@ -1,3 +1,6 @@
+@use 'sass:color' as color;
+@use 'main' as *;
+
 // Estilos principais
 $primary-color: #333;
 
@@ -7,5 +10,5 @@ body {
 }
 
 h1 {
-    color: darken($primary-color, 10%);
+    color: color.adjust($primary-color, $lightness: -10%);
 }

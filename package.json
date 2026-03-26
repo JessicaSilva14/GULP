@@ -7,11 +7,13 @@
     "start": "gulp",
     "build": "gulp sass && gulp js && gulp images",
     "watch": "gulp watch",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "npm run build && gulp deploy"
   },
   "devDependencies": {
     "browser-sync": "^3.0.0",
     "gulp": "^5.0.0",
+    "gulp-gh-pages": "^0.5.4",
     "gulp-imagemin": "^7.1.0",
     "gulp-sass": "^5.1.0",
     "gulp-uglify": "^3.0.2",
